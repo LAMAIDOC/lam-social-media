@@ -58,6 +58,8 @@ camera light; the sample name on the throat result is covered). Rebuild with `py
 | demo-med-add | 13.7 | Add New Medication: Amoxicillin (Oral Liquid), 10 ml, twice a day, first dose 6:00 PM, 7 days, then Review and Save; ends on Med Tracker with the dose listed (med_tracker_v2, Nov 22, 2026) | Medication, "set it up once" |
 | demo-med-dose | 8.6 | Med Tracker: Amoxicillin 10 ml at 6:00 PM, then the dose ticked off; holds on the tick (med_tracker_v2, Nov 22, 2026). **Chad's pick (Nov 22, 2026): the first choice for any medication piece** | Medication |
 | demo-med-progress | 7.3 | Med Progress calendar, then the Share Medication Progress card (med_tracker_v2, Nov 22, 2026) | Medication, sharing |
+| demo-med-dose-nn | 8.6 | demo-med-dose with the child's name removed from the selector (Chad, Dec 7, 2026: the sample name "James" didn't fit a girl). Use the -nn clips whenever the child in the story is not a boy | Medication |
+| demo-med-progress-nn | 7.3 | demo-med-progress with the name removed from the selector and the card title (now "Medication Progress") | Medication, sharing |
 
 - App first pieces use demo-check-head and demo-check-throat back to back: the two real reassuring results we have.
 - The medication clips were remade on Nov 22, 2026 from Chad's new recording (med_tracker_v2: Amoxicillin, a common
