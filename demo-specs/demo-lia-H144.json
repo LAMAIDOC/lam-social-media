@@ -1,0 +1,8 @@
+{"time": "6:24", "stamp": "6:24 PM", "steps": [
+ {"vitals": {"rows": [["Heart rate", "104 bpm", "Normal"], ["Breathing rate", "22 /min", "Normal"], ["Oxygen level", "98%", "Normal"], ["Temperature", "101.2°F", "Elevated"]], "name": "Lily", "date": "12.20.2026"}},
+ {"care": {"title": "Care recommendation", "paras": [
+   "Lily's heart rate, breathing rate and oxygen level look reassuring for this check. Her temperature is 101.2°F (38.4°C).",
+   "A fever like this is common with a virus. Keep her comfortable and watch how she's acting tonight."],
+  "sections": [["What to do now", ["Dress her in light layers", "Offer sips of water often", "Recheck her temperature at 10pm"]],
+               ["Get medical care right away if", ["She is working hard to breathe", "She is hard to wake or very floppy", "She stops drinking"]]]}},
+ {"hold": 0.8}]}

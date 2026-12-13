@@ -1,0 +1,15 @@
+{"time": "2:08", "stamp": "2:08 AM", "steps": [
+ {"user": "Lily feels hot. She's asleep"},
+ {"lia": "Which symptoms are you noticing for Lily? You can select more than one.",
+  "grid": ["Fever", "Difficulty breathing", "Cough", "Runny Nose", "Sneezing", "Skin Rash", "Headache", "Vomiting", "Ear Pain", "Sore Throat", "Joint pain", "Diarrhea", "Constipation", "Loss of Appetite", "Fatigue", "Other"],
+  "pick": ["Fever"], "button": "Proceed with selected choices", "answer": "Selected\n\n- Fever"},
+ {"lia": "For the fever, how high was Lily's temperature?",
+  "options": ["Under 100.4°F (38°C)", "100.4°F - 102.2°F (38°C - 39°C)", "Over 102.2°F (39°C)", "Not measured / Not sure"],
+  "pick": ["100.4°F - 102.2°F (38°C - 39°C)"], "answer": "100.4°F - 102.2°F (38°C - 39°C)"},
+ {"lia": "Is Lily sleeping comfortably and breathing normally?", "options": ["Yes", "No", "Not sure"], "pick": ["Yes"], "answer": "Yes"},
+ {"care": {"title": "Care recommendation", "paras": [
+   "Lily has a fever between 100.4°F and 102.2°F (38°C to 39°C) and is sleeping comfortably and breathing normally.",
+   "A fever like this is usually the body fighting a common virus. There is no need to wake her to give medicine."],
+  "sections": [["What to do now", ["Let her sleep", "Check her again at 6am: her temperature, her breathing and how she's acting", "Offer drinks when she wakes"]],
+               ["Get medical care right away if", ["She is hard to wake or very floppy", "She is working hard to breathe", "Her fever goes over 104°F (40°C)"]]]}},
+ {"hold": 0.8}]}

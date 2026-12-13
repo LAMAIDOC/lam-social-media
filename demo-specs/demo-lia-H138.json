@@ -1,0 +1,8 @@
+{"time": "11:42", "stamp": "11:42 PM", "steps": [
+ {"vitals": {"rows": [["Heart rate", "78 bpm", "Normal"], ["Breathing rate", "18 /min", "Normal"], ["Oxygen level", "98%", "Normal"], ["Temperature", "98.6°F", "Normal"]], "name": "Lily", "date": "12.17.2026"}},
+ {"care": {"title": "Care recommendation", "paras": [
+   "Lily's breathing rate, heart rate and oxygen level look within the expected range for a sleeping child.",
+   "Calm, quiet breathing during sleep is a good sign."],
+  "sections": [["What to do now", ["Let her sleep", "Check again if her breathing sounds noisy or looks like hard work"]],
+               ["Get medical care right away if", ["She grunts with each breath out", "The skin between her ribs pulls in with each breath", "Her lips look blue or gray"]]]}},
+ {"hold": 0.8}]}
