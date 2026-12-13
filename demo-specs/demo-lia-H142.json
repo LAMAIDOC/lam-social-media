@@ -1,0 +1,14 @@
+{"time": "7:12", "stamp": "7:12 AM", "steps": [
+ {"user": "Lily woke up with her right eye crusted shut"},
+ {"lia": "Thanks for telling me. Which of these are you noticing with Lily's eye? You can select more than one.",
+  "grid": ["Yellow discharge", "Red eye", "Puffy eyelid", "Eye pain", "Trouble seeing", "Itchy eye", "Fever", "None of these"],
+  "pick": ["Yellow discharge", "Puffy eyelid"], "button": "Proceed with selected choices",
+  "answer": "Selected\n\n- Yellow discharge\n- Puffy eyelid"},
+ {"lia": "To make sure I've got this right, is Lily having any eye pain, trouble seeing, or a fever?",
+  "options": ["No, none of these", "Yes"], "pick": ["No, none of these"], "answer": "No, none of these"},
+ {"care": {"title": "Care recommendation", "paras": [
+   "Lily's eye has yellow discharge and a slightly puffy eyelid, with no pain, trouble seeing or fever.",
+   "This looks most like pink eye with discharge (conjunctivitis). Yellow discharge can need eye drops, so a call to her doctor today is the right next step."],
+  "sections": [["What to do now", ["Wipe the eye gently with a warm, wet cloth, from the inner corner outward", "Wash hands after touching her eyes", "Call her doctor today to ask about a visit"]],
+               ["Get medical care sooner if", ["Her eyelid becomes very red or swollen", "She has eye pain or trouble seeing"]]]}},
+ {"hold": 0.8}]}

@@ -1,0 +1,12 @@
+{"time": "4:48", "stamp": "4:48 PM", "steps": [
+ {"user": "Mia bumped her forehead on the slide"},
+ {"lia": "I'm sorry, bumps are no fun. How is Mia acting right now?",
+  "options": ["Playing and acting like herself", "Crying and hard to comfort", "Very sleepy or hard to wake", "She vomited"],
+  "pick": ["Playing and acting like herself"], "answer": "Playing and acting like herself"},
+ {"lia": "Did Mia pass out or seem confused at any point after the bump?",
+  "options": ["No", "Yes", "Not sure"], "pick": ["No"], "answer": "No"},
+ {"care": {"title": "Care recommendation", "paras": [
+   "Mia is acting like herself after a bump on her forehead, with no passing out or confusion. This looks like a minor head bump."],
+  "sections": [["What to do now", ["Hold a cold pack wrapped in a cloth on the bump for up to 20 minutes", "Check on her through the evening: she should play, eat and talk as usual", "She can nap and sleep at her usual time"]],
+               ["Get medical care right away if", ["She vomits more than once or is hard to wake", "She is not acting like herself"]]]}},
+ {"hold": 0.8}]}
