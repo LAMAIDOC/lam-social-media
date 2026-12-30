@@ -1,0 +1,16 @@
+{"time": "3:06", "stamp": "3:06 AM", "steps": [
+ {"user": "Sofia woke up at 3am with a cough I've never heard from her"},
+ {"lia": "I'm sorry you're both up. Which symptoms are you noticing for Sofia? You can select more than one.",
+  "grid": ["Fever", "Cough", "Runny nose", "Vomiting", "Rash", "Fussy", "Trouble breathing", "None of these"],
+  "pick": ["Cough"], "button": "Proceed with selected choices",
+  "answer": "Selected\n\n- Cough"},
+ {"lia": "What does Sofia's cough sound like?",
+  "options": ["Barky, like a seal", "Wet, with mucus", "Dry and tickly"], "pick": ["Barky, like a seal"], "answer": "Barky, like a seal"},
+ {"lia": "While she is calm, is there a harsh, noisy sound when she breathes in, or do her ribs pull in with each breath? Does she have a fever?",
+  "options": ["No, none of these", "Yes"], "pick": ["No, none of these"], "answer": "No, none of these"},
+ {"care": {"title": "Care recommendation", "paras": [
+   "Sofia has a barky cough, with calm breathing, no ribs pulling in and no fever.",
+   "A barky cough at night is often croup. For a baby under 1 year, contact her pediatrician within 24 hours."],
+  "sections": [["What to do now", ["Bundle her up and give her a few minutes of cool night air", "Keep her calm and upright on your chest", "Call her pediatrician first thing tomorrow morning"]],
+               ["Get medical care right away if", ["Her ribs pull in with each breath", "She makes a harsh sound breathing in while calm", "Her lips look blue or gray"]]]}},
+ {"hold": 0.8}]}
